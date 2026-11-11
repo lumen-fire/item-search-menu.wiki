@@ -1,1 +1,7 @@
-Welcome to the item-search-menu wiki!
+* Config
+* Permissions
+* Command Usage
+  - Categories
+  - Extra Items
+  - Blacklist
+
