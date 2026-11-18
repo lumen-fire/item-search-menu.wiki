@@ -1,4 +1,5 @@
-This is the wiki for the item-search-menu plugin. It documents the command usage, config, and permissions of the plugin.
+This is the wiki for the item-search-menu plugin. It documents the installation, command usage, config, and permissions of the plugin.
+* [Installing](https://github.com/lumen-fire/item-search-menu/wiki/Installation)
 * [Config](https://github.com/lumen-fire/item-search-menu/wiki/Config)
 * [Permissions](https://github.com/lumen-fire/item-search-menu/wiki/Permissions)
 * [Categories](https://github.com/lumen-fire/item-search-menu/wiki/Categories)
